@@ -78,7 +78,7 @@
     "commander": "9.5.0",
     "dataloader": "2.2.2",
     "dedent": "0.7.0",
-    "graphql": "16.8.1",
+    "graphql": "16.15.0",
     "graphql-tag": "2.12.6",
     "inquirer": "8.2.6",
     "is-plain-object": "5.0.0",
@@ -95,7 +95,7 @@
     "redis": "4.6.7"
   },
   "resolutions": {
-    "graphql": "16.8.1"
+    "graphql": "16.15.0"
   },
   "jest": {
     "rootDir": "./",
